@@ -89,9 +89,8 @@ Before running CMake, create a `build` folder inside the project so the structur
 If everything looks correct, go to the build folder with `cd build` and run `cmake ..`
 No error should occur and the `build` folder should now be filled with build files.
 ### Compiling the project
-You can compile the project directly in the terminal using the following command : 
+You can compile the project directly in the terminal using the following command : `cmake --build .`
 
-`cmake --build .`
 If there is no error, there should be an executable somewhere in the `build` directory (sometimes in subdirectories).
 ## Testing the executable
 Copy the executable in the `build` directory, create an empty `test` folder, get a sample `test.zip` of your choice somewhere and place it in the `build` directory. Once you are done, run the executable and check if the zip was properly unzipped in the `test` directory.
